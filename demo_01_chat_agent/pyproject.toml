@@ -1,0 +1,9 @@
+[project]
+name = "demo-01-chat-agent"
+version = "0.1.0"
+description = "A minimal DeepSeek command-line chat agent."
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
